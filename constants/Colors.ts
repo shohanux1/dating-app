@@ -1,26 +1,89 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#FF6B9D';
+const tintColorDark = '#FF8AB4';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    // Primary colors - Romantic pink/rose
+    primary: '#FF6B9D',
+    primaryHover: '#E55A8A',
+    primaryPressed: '#CC4A77',
+    
+    // Background colors
+    background: '#FFFFFF',
+    backgroundSecondary: '#FEF7FA',
+    backgroundTertiary: '#FDF2F7',
+    
+    // Surface colors
+    surface: '#FFFFFF',
+    surfaceSecondary: '#FEF7FA',
+    surfaceTertiary: '#FDF2F7',
+    
+    // Border colors
+    border: '#F0E6EA',
+    borderSecondary: '#F5EDF0',
+    borderTertiary: '#FAF5F7',
+    
+    // Text colors
+    text: '#1A1A1A',
+    textSecondary: '#6B7280',
+    textTertiary: '#9CA3AF',
+    textInverse: '#FFFFFF',
+    
+    // Status colors
+    success: '#10B981',
+    warning: '#F59E0B',
+    error: '#EF4444',
+    info: '#3B82F6',
+    
+    // Shadow colors
+    shadow: 'rgba(255, 107, 157, 0.08)',
+    shadowSecondary: 'rgba(255, 107, 157, 0.04)',
+    
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    tabIconDefault: '#6B7280',
     tabIconSelected: tintColorLight,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    // Primary colors - Romantic pink/rose
+    primary: '#FF8AB4',
+    primaryHover: '#FF9BC5',
+    primaryPressed: '#FF7AA3',
+    
+    // Background colors
+    background: '#0A0A0A',
+    backgroundSecondary: '#1A1A1A',
+    backgroundTertiary: '#2A2A2A',
+    
+    // Surface colors
+    surface: '#1A1A1A',
+    surfaceSecondary: '#2A2A2A',
+    surfaceTertiary: '#3A3A3A',
+    
+    // Border colors
+    border: '#2A2A2A',
+    borderSecondary: '#3A3A3A',
+    borderTertiary: '#4A4A4A',
+    
+    // Text colors
+    text: '#FFFFFF',
+    textSecondary: '#A1A1AA',
+    textTertiary: '#71717A',
+    textInverse: '#0A0A0A',
+    
+    // Status colors
+    success: '#22C55E',
+    warning: '#FBBF24',
+    error: '#F87171',
+    info: '#60A5FA',
+    
+    // Shadow colors
+    shadow: 'rgba(255, 138, 180, 0.2)',
+    shadowSecondary: 'rgba(255, 138, 180, 0.1)',
+    
     tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
+    tabIconDefault: '#71717A',
     tabIconSelected: tintColorDark,
   },
 };
+
+export type ColorScheme = keyof typeof Colors;
